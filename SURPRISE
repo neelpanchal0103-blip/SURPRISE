@@ -1,0 +1,163 @@
+<!-- IMPORTANT:
+Your current link is a Google Drive FOLDER link, not a direct video file link.
+To make the website work:
+1. Open the folder
+2. Open the exact video
+3. Click Share > Anyone with the link
+4. Copy the FILE link (not folder)
+5. Replace YOUR_FILE_ID below
+
+Format:
+https://drive.google.com/file/d/YOUR_FILE_ID/view
+
+Then use:
+https://drive.google.com/uc?export=download&id=YOUR_FILE_ID
+
+Google Drive direct file links need the file ID converted to direct download format to work properly in HTML video embeds. :contentReference[oaicite:0]{index=0}
+-->
+
+<!-- =========================
+FILE 1: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check This Out</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+      color:white;
+    }
+
+    .container{
+      text-align:center;
+    }
+
+    h1{
+      font-size:3rem;
+      margin-bottom:15px;
+      letter-spacing:2px;
+    }
+
+    p{
+      font-size:1.1rem;
+      margin-bottom:25px;
+      opacity:0.8;
+    }
+
+    button{
+      padding:14px 35px;
+      border:none;
+      border-radius:30px;
+      font-size:1rem;
+      cursor:pointer;
+      background:white;
+      color:#111;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.08);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Hey</h1>
+  <p>Wanted to show you something.</p>
+  <button onclick="window.location.href='video.html'">Click Here</button>
+</div>
+
+</body>
+</html><!-- =========================
+FILE 2: video.html
+Replace YOUR_FILE_ID with your actual Google Drive file ID
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch This</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    h1{
+      font-size:2.5rem;
+      margin-bottom:15px;
+    }
+
+    p{
+      margin-bottom:20px;
+      opacity:0.8;
+    }
+
+    video{
+      width:85%;
+      max-width:900px;
+      border-radius:15px;
+      box-shadow:0 8px 25px rgba(0,0,0,0.5);
+    }
+
+    button{
+      margin-top:20px;
+      padding:12px 28px;
+      border:none;
+      border-radius:25px;
+      background:white;
+      color:#111;
+      font-weight:bold;
+      cursor:pointer;
+    }
+
+    button:hover{
+      transform:scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<h1>Watch This</h1>
+<p>Thought you’d like it.</p>
+
+<video controls autoplay>
+  <source src="https://drive.google.com/uc?export=download&id=YOUR_FILE_ID" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<button onclick="window.location.href='index.html'">Back</button>
+
+</body>
+</html>
